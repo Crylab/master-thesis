@@ -1,0 +1,37 @@
+\babel@toc {english}{}\relax 
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {1.1}{\ignorespaces Share of electronics cost in total automotive cost }}{2}{}%
+\contentsline {figure}{\numberline {1.2}{\ignorespaces Robotic platform}}{5}{}%
+\contentsline {figure}{\numberline {1.3}{\ignorespaces Single arm idea}}{6}{}%
+\contentsline {figure}{\numberline {1.4}{\ignorespaces Robots tools}}{6}{}%
+\contentsline {figure}{\numberline {1.5}{\ignorespaces Bilateral wiring idea}}{7}{}%
+\contentsline {figure}{\numberline {1.6}{\ignorespaces Cable holder}}{7}{}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces Robot's workspace}}{12}{}%
+\contentsline {figure}{\numberline {2.2}{\ignorespaces Robot's configurations}}{13}{}%
+\contentsline {figure}{\numberline {2.3}{\ignorespaces Sensitive skin}}{18}{}%
+\contentsline {figure}{\numberline {2.4}{\ignorespaces Spherical approximation}}{19}{}%
+\contentsline {figure}{\numberline {2.5}{\ignorespaces Voxel approximation}}{20}{}%
+\contentsline {figure}{\numberline {2.6}{\ignorespaces Robot's mesh}}{20}{}%
+\contentsline {figure}{\numberline {2.7}{\ignorespaces Minkovski addition}}{21}{}%
+\contentsline {figure}{\numberline {2.8}{\ignorespaces Four iterations of GJK algorithm}}{22}{}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {3.1}{\ignorespaces Wall overcoming}}{31}{}%
+\contentsline {figure}{\numberline {3.2}{\ignorespaces Alternative bilateral wiring}}{33}{}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {4.1}{\ignorespaces General external structure}}{37}{}%
+\contentsline {figure}{\numberline {4.2}{\ignorespaces General internal structure}}{38}{}%
+\contentsline {figure}{\numberline {4.3}{\ignorespaces Client library UML diagram}}{39}{}%
+\contentsline {figure}{\numberline {4.4}{\ignorespaces Geometry library UML diagram}}{41}{}%
+\contentsline {figure}{\numberline {4.5}{\ignorespaces An example of auxiliary areas}}{42}{}%
+\contentsline {figure}{\numberline {4.6}{\ignorespaces FSM of robots states}}{42}{}%
+\contentsline {figure}{\numberline {4.7}{\ignorespaces Code generation and testing structure}}{45}{}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {5.1}{\ignorespaces Cable anchors}}{50}{}%
+\contentsline {figure}{\numberline {5.2}{\ignorespaces Cable insertion}}{51}{}%
+\contentsline {figure}{\numberline {5.3}{\ignorespaces Cable configuration changing procedure}}{52}{}%
+\contentsline {figure}{\numberline {5.4}{\ignorespaces Duct elasticity}}{53}{}%
+\contentsline {figure}{\numberline {5.5}{\ignorespaces The interference cables}}{54}{}%
+\contentsline {figure}{\numberline {5.6}{\ignorespaces Dispatcher library UML diagram}}{54}{}%
+\contentsline {figure}{\numberline {5.7}{\ignorespaces Trilateral setup}}{55}{}%
+\contentsline {figure}{\numberline {5.8}{\ignorespaces Origin insertion example}}{55}{}%
