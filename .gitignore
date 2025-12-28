@@ -3,7 +3,7 @@
 *.blg
 *.log
 *.out
-latex.pdf
+main.pdf
 *.synctex.gz
 *.toc
 .idea/
@@ -17,3 +17,4 @@ _minted*/
 *.vrb
 build/
 out/
+.DS_Store
