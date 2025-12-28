@@ -1,23 +1,3 @@
-# LaTeX template repository with continuous integration  
+# Master Thesis in Automation Engineering: <br>"DEVELOPMENT OF A ROBOTIC SYSTEM FOR SWITCHGEAR CABLING"
 
-[![Build LaTeX and deploy on GitHub Releases](https://github.com/DanySK/Template-LaTeX-CI/actions/workflows/build-and-deploy-latex.yml/badge.svg)](https://github.com/DanySK/Template-LaTeX-CI/actions/workflows/build-and-deploy-latex.yml)
-
-This repository is meant to be used as template for quickly starting LaTeX projects,
-having them built on a continuous integrator, and having them quickly deployed in GitHub releases.
-
-The build system is based on Gradle, using [the latex-gradle plugin](https://github.com/DanySK/gradle-latex).
-
-The file being built is a LaTeX quick reference by [Mark Gates](http://www.icl.utk.edu/~mgates3/), kudos to him.
-
-## Using the project
-
-1. Create a new repo using the "Use this template" button
-2. Delete existing tex files and add yours
-
-**IMPORTANT**: Make sure to have a magic comment like `% !TeX root = somefile.tex` in the header of any `tex` file that is not meant to be compiled!
-
-## Contributing to the project
-
-I gladly review pull requests and I'm happy to improve the work.
-If the software was useful to you, please consider supporting my development activity
-[![paypal](https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=5P4DSZE5DV4H2&currency_code=EUR)
+Industrial robots are an inalienable part of modern automated production. Typical applications of robots include welding, painting, (dis)assembly, packaging, labeling, palletizing, pick and place and others. Many of that applications includes object manipulation. If the shape and position of the object are known in advance, it is possible to design the trajectory of the robot's end-effector to take and place. Such a strategy is applicable for rigid objects and widely used in the manufacturing field. But flexible (deformable) objects can change their shape and position upon contact with the robot's end-effector or environment. That is the reason why the general approach is unacceptable. It means that the robot can fail to grasp such an object and can't place it in the desired position. This thesis has addressed the problem of cable manipulation by bilateral robotic setup for the industrial manufacturing of electrical switchgear. The considered solution is based on the idea of tensioned cable. If the cable was grasped by the ends and tensioned, it has a line shape. Since the position of the robot's end-effectors known, the position of the cable is known as well. Such an approach is capable to place cable in cable ducts of switchgear. The considered solution has been tested experimentally on a real bilateral robotic setup.
